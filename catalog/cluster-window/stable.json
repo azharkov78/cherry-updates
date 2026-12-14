@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "entry": {
+    "id": "cluster-window",
+    "title": "Карта на приборке",
+    "group": "navigation",
+    "packageName": "ru.yandex.yandexnavi",
+    "versionName": "0.2.20",
+    "versionCode": 22,
+    "channel": "stable",
+    "minSdk": 28,
+    "abis": [],
+    "url": "https://github.com/azharkov78/cherry-updates/releases/download/cluster-window-v0.2.20/cherry-cluster-window-0.2.20.apk",
+    "sizeBytes": 746253,
+    "sha256": "ec97d0cdd60086037ada5f3b8a51c65f2e91b0f76a8ab3ddf67013df9c9e5ef2",
+    "signerSha256": "0cacfea9b35c5547264bc674a1dc4c1378d106fbcfdf5ff812f270246cf6cd14"
+  }
+}
