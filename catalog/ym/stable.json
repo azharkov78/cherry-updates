@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "packageName": "ru.cherry.yam",
-  "versionCode": 113,
-  "versionName": "0.1.0-build113",
+  "versionCode": 114,
+  "versionName": "0.1.0-build114",
   "channel": "stable",
   "minSdk": 28,
-  "releaseNotes": "Поддержка в Telegram с QR-кодом. Поиск аудиокниг с обложками, закладки и обновление плейлиста при запуске. Штатное FM на совместимых ГУ, настройки жанров «Моей волны», оформление и визуализация.",
+  "releaseNotes": "В «О приложении» добавлена кнопка «Поблагодарить». Там же доступны канал Telegram и QR-код. В плеере есть поиск аудиокниг с обложками, закладки, обновление плейлиста при запуске, настройка «Моей волны», штатное FM на совместимых ГУ, скины и визуализация.",
   "apk": {
-    "primaryUrl": "https://github.com/azharkov78/cherry-updates/releases/download/ym-v0.1.0-build113/YamCherry-0.1.0-build113.apk",
+    "primaryUrl": "https://github.com/azharkov78/cherry-updates/releases/download/ym-v0.1.0-build114/YamCherry-0.1.0-build114.apk",
     "alternativeUrl": "",
     "sizeBytes": 6908373,
-    "sha256": "a479b5d4552b252d02aa8a0b6d268be590abfed9b9ae5cd0e1dd9a2308891199"
+    "sha256": "dea8848c34c67ba77dd1d08d6c0dcadf83c80b0e4028515befcf4c54fc712dfe"
   }
 }
