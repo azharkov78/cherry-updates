@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "packageName": "ru.cherry.client",
+  "versionName": "0.1.115",
+  "versionCode": 116,
+  "channel": "stable",
+  "minSdk": 28,
+  "sourceCommit": "78098a82fd38bd877c6e1ab04880988b785a1d08",
+  "apk": {
+    "primaryUrl": "https://github.com/azharkov78/cherry-updates/releases/download/remote-v0.1.115/cherry-remote-0.1.115-notifications.apk",
+    "alternativeUrl": "",
+    "sha256": "5e74f7cb07067ab3d36f961a95aa751006604817731ff97e4cc0f2fe55d65ac8",
+    "sizeBytes": 21004570
+  },
+  "releaseNotes": "Поддержка Cherry: офлайн QR и ссылка Telegram. Обновления из GitHub с сохранением прежних настроек и защиты APK."
+}
