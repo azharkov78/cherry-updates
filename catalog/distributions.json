@@ -214,6 +214,26 @@
       "sizeBytes": 6908373,
       "sha256": "dea8848c34c67ba77dd1d08d6c0dcadf83c80b0e4028515befcf4c54fc712dfe",
       "signerSha256": "0a12010797dea02b8104a5c628b8862f5d54c9de818f369595b55f6bd0e4b816"
+    },
+    {
+      "id": "aatv",
+      "title": "Кинокадр",
+      "group": "apps",
+      "packageName": "ru.azharkov.tv",
+      "versionName": "1.4.41",
+      "versionCode": 1004041,
+      "channel": "stable",
+      "minSdk": 26,
+      "abis": [
+        "arm64-v8a",
+        "armeabi-v7a",
+        "x86",
+        "x86_64"
+      ],
+      "url": "https://github.com/azharkov78/cherry-updates/releases/download/aatv-v1.4.41/AAtv.apk",
+      "sizeBytes": 4345272,
+      "sha256": "49749f29c5f2159b7c5bdd4e14a5788260b9b94b92abe6fefaeda44e0c6edaa3",
+      "signerSha256": "ba69e62c2c3a8cf6bb73da049efb58a0e9fcf7e36b9fab522ff48246871cd2c8"
     }
   ]
 }
