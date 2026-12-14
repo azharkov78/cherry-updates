@@ -1,0 +1,219 @@
+{
+  "schemaVersion": 1,
+  "entries": [
+    {
+      "id": "agent",
+      "title": "Cherry Agent",
+      "group": "apps",
+      "packageName": "ru.cherry.tracker",
+      "versionName": "0.1.155",
+      "versionCode": 156,
+      "channel": "stable",
+      "minSdk": 28,
+      "abis": [],
+      "url": "https://github.com/azharkov78/cherry-updates/releases/download/agent-v0.1.155/cherry-agent-0.1.155.apk",
+      "sizeBytes": 2659991,
+      "sha256": "d381b9f22989b9b71ebdc530d820f522ec58f16d5c36ac56c8d1c4bc057a901a",
+      "signerSha256": "02ed664046e41cc037905a83788fcd8111a41a99e358c217f8806b702caaecf3"
+    },
+    {
+      "id": "cherry-navigation",
+      "title": "Яндекс Навигатор 3.97",
+      "group": "navigation",
+      "packageName": "ru.cherry.navigation",
+      "versionName": "3.97-cherry.17",
+      "versionCode": 3974870,
+      "channel": "stable",
+      "minSdk": 17,
+      "abis": [
+        "arm64-v8a"
+      ],
+      "url": "https://github.com/azharkov78/cherry-updates/releases/download/cherry-navigation-v3.97-cherry.17/Cherry-Navigation-3.97-cherry.17-arm64.apk",
+      "sizeBytes": 107245047,
+      "sha256": "7929c66731b80df5295c06d9c19ccd2ad6ca5815a864f5b9e46cdf4f844bc2ec",
+      "signerSha256": "a55851b487e2ff6ec71cc207149487b5bbebe01b3bbf2d8a227fd4ac6d096b07"
+    },
+    {
+      "id": "cluster-navigator",
+      "title": "Карта на приборке",
+      "group": "navigation",
+      "packageName": "ru.cherry.clusternavigator",
+      "versionName": "0.1.3",
+      "versionCode": 4,
+      "channel": "stable",
+      "minSdk": 28,
+      "abis": [],
+      "url": "https://github.com/azharkov78/cherry-updates/releases/download/cluster-navigator-v0.1.3/cherry-cluster-navigator-0.1.3.apk",
+      "sizeBytes": 602893,
+      "sha256": "b7595ba35dec34739bd37fd985ad57923cefefba1f59990b339f0095d642aa8b",
+      "signerSha256": "de3a0b0bd3a689160a2f79cf8c8ef84bb11101c364c02e78553a54bcde72a50f"
+    },
+    {
+      "id": "cluster-navigator-beta",
+      "title": "Карта на приборке (бета)",
+      "group": "navigation",
+      "packageName": "ru.cherry.clusternavigator",
+      "versionName": "0.1.4",
+      "versionCode": 5,
+      "channel": "beta",
+      "minSdk": 28,
+      "abis": [],
+      "url": "https://github.com/azharkov78/cherry-updates/releases/download/cluster-navigator-v0.1.4-beta/cherry-cluster-navigator-0.1.4.apk",
+      "sizeBytes": 606989,
+      "sha256": "8c2c45e7ac55e4901a1e5698f8b68644e84be0f2727f55a03714df01ec761134",
+      "signerSha256": "de3a0b0bd3a689160a2f79cf8c8ef84bb11101c364c02e78553a54bcde72a50f"
+    },
+    {
+      "id": "launcher",
+      "title": "Cherry Launcher",
+      "group": "apps",
+      "packageName": "ru.cherry.launcher",
+      "versionName": "0.1.47",
+      "versionCode": 48,
+      "channel": "stable",
+      "minSdk": 28,
+      "abis": [],
+      "url": "https://github.com/azharkov78/cherry-updates/releases/download/launcher-v0.1.47/cherry-launcher-0.1.47.apk",
+      "sizeBytes": 1660177,
+      "sha256": "b5f0d2e4de976e49dd6c66dcc579783540ed4e97bb9b7fdf723a804756305376",
+      "signerSha256": "acd2ec4df084adf826486c52e5aea7aca9389bc5875af4bd065b3f155a0cca3f"
+    },
+    {
+      "id": "radio",
+      "title": "Cherry Радио",
+      "group": "apps",
+      "packageName": "ru.cherry.radio",
+      "versionName": "0.3.14",
+      "versionCode": 20,
+      "channel": "stable",
+      "minSdk": 28,
+      "abis": [],
+      "url": "https://github.com/azharkov78/cherry-updates/releases/download/radio-v0.3.14/cherry-radio-0.3.14.apk",
+      "sizeBytes": 992703,
+      "sha256": "78700d4747c2a9646dbdd96cbb0222224916144c32f0944071044f98f72e618c",
+      "signerSha256": "8e703cef828005be3242a4cb5df82e530c7e3c38879bf2bc58f37c8745d6971d"
+    },
+    {
+      "id": "starline-cluster",
+      "title": "StarLine для приборки",
+      "group": "navigation",
+      "packageName": "ru.yandex.yandexnavi",
+      "versionName": "0.19.0-cherry.27",
+      "versionCode": 61,
+      "channel": "stable",
+      "minSdk": 24,
+      "abis": [
+        "arm64-v8a"
+      ],
+      "url": "https://github.com/azharkov78/cherry-updates/releases/download/starline-hud-v0.19.0-cherry27/Cherry-Navigation-HUD27-Cluster.apk",
+      "sizeBytes": 19766241,
+      "sha256": "fa507fda86c4c0e373dc35872c5e2ca3996eb34cd98ace1ae1302024ec3e727b",
+      "signerSha256": "f4e69dad622b99c81a95a9bc41d4f1c233c16a34df110625158d0fca8317d81d"
+    },
+    {
+      "id": "starline-standard",
+      "title": "StarLine без приборки",
+      "group": "navigation",
+      "packageName": "ru.starline.navigator",
+      "versionName": "0.19.0-cherry.27",
+      "versionCode": 61,
+      "channel": "stable",
+      "minSdk": 24,
+      "abis": [
+        "arm64-v8a"
+      ],
+      "url": "https://github.com/azharkov78/cherry-updates/releases/download/starline-hud-v0.19.0-cherry27/StarLine-HUD27-Standard.apk",
+      "sizeBytes": 19766241,
+      "sha256": "9fb4e3deff0a81ca8b48953ab8e7aed629a042e32ac329be4e8c1eb45ccef9f1",
+      "signerSha256": "f4e69dad622b99c81a95a9bc41d4f1c233c16a34df110625158d0fca8317d81d"
+    },
+    {
+      "id": "voice",
+      "title": "Cherry Voice",
+      "group": "apps",
+      "packageName": "ru.cherry.voicekey",
+      "versionName": "0.6.122",
+      "versionCode": 139,
+      "channel": "stable",
+      "minSdk": 28,
+      "abis": [],
+      "url": "https://github.com/azharkov78/cherry-updates/releases/download/voice-v0.6.122/CherryVoice-0.6.122.apk",
+      "sizeBytes": 1893833,
+      "sha256": "388556220d2b9738fad023621067adb3cc52a20acf3baa980cde6b7942e6280d",
+      "signerSha256": "f9b3e6102ae767e680720a3a494659a7d1c06d3124c31c198bcc20359ef83342"
+    },
+    {
+      "id": "voice-local-49",
+      "title": "Cherry Voice · тест распознавания 1 408 фраз",
+      "group": "apps",
+      "packageName": "ru.cherry.sttpilot",
+      "versionName": "0.3.4",
+      "versionCode": 7,
+      "channel": "beta",
+      "minSdk": 28,
+      "abis": [],
+      "url": "https://github.com/azharkov78/cherry-updates/releases/download/voice-local-49-v0.3.4/cherry-local-49-diagnostics.apk",
+      "sizeBytes": 1708925,
+      "sha256": "f4623a3bff0d3f66ff44fb1eb9d4d89f35a66be8cf03acd154c6ade3582f250e",
+      "signerSha256": "3c4ecff7bf7eb2d5b48b06617dee873434be9dbc0d3023ded5d13089b77ea075"
+    },
+    {
+      "id": "voice-stt",
+      "title": "Облегчённый Vosk 48 · +265 команд",
+      "group": "apps",
+      "packageName": "ru.cherry.voicestt",
+      "versionName": "1.0.7",
+      "versionCode": 8,
+      "channel": "stable",
+      "minSdk": 28,
+      "abis": [
+        "arm64-v8a",
+        "armeabi-v7a",
+        "x86",
+        "x86_64"
+      ],
+      "url": "https://github.com/azharkov78/cherry-updates/releases/download/voice-vosk48-v1.0.7/CherryVoice-Vosk-1.0.7.apk",
+      "sizeBytes": 38667629,
+      "sha256": "fd256b0618363de570232df5ebe6e69b52cf5a242736a266136efa69fe23241b",
+      "signerSha256": "f9b3e6102ae767e680720a3a494659a7d1c06d3124c31c198bcc20359ef83342"
+    },
+    {
+      "id": "voice-vosk-48",
+      "title": "Cherry Vosk 48",
+      "group": "apps",
+      "packageName": "ru.cherry.vosklimited",
+      "versionName": "0.3.6",
+      "versionCode": 9,
+      "channel": "beta",
+      "minSdk": 28,
+      "abis": [
+        "arm64-v8a",
+        "armeabi-v7a"
+      ],
+      "url": "https://github.com/azharkov78/cherry-updates/releases/download/voice-vosk-48-v0.3.6/cherry-vosk-48.apk",
+      "sizeBytes": 32213166,
+      "sha256": "405ef4fc702d89788b2812b3701b0879de615ab38b989104ee2fe08348b8a496",
+      "signerSha256": "3c4ecff7bf7eb2d5b48b06617dee873434be9dbc0d3023ded5d13089b77ea075"
+    },
+    {
+      "id": "ym",
+      "title": "ЯМCherry",
+      "group": "apps",
+      "packageName": "ru.cherry.yam",
+      "versionName": "0.1.0-build114",
+      "versionCode": 114,
+      "channel": "stable",
+      "minSdk": 28,
+      "abis": [
+        "arm64-v8a",
+        "armeabi-v7a",
+        "x86",
+        "x86_64"
+      ],
+      "url": "https://github.com/azharkov78/cherry-updates/releases/download/ym-v0.1.0-build114/YamCherry-0.1.0-build114.apk",
+      "sizeBytes": 6908373,
+      "sha256": "dea8848c34c67ba77dd1d08d6c0dcadf83c80b0e4028515befcf4c54fc712dfe",
+      "signerSha256": "0a12010797dea02b8104a5c628b8862f5d54c9de818f369595b55f6bd0e4b816"
+    }
+  ]
+}
