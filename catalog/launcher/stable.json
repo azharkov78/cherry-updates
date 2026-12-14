@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "versionName": "0.1.47",
+  "versionCode": 48,
+  "packageName": "ru.cherry.launcher",
+  "channel": "stable",
+  "minSdk": 28,
+  "releaseNotes": "Поддержка Cherry со ссылкой Telegram и офлайн QR-кодом. Обновления переведены на GitHub. Поддержка DAB API 2 Cherry Inside 83. Физический ГУ предстоит проверить.",
+  "apk": {
+    "primaryUrl": "https://github.com/azharkov78/cherry-updates/releases/download/launcher-v0.1.47/cherry-launcher-0.1.47.apk",
+    "sizeBytes": 1660177,
+    "sha256": "b5f0d2e4de976e49dd6c66dcc579783540ed4e97bb9b7fdf723a804756305376",
+    "alternativeUrl": ""
+  }
+}
