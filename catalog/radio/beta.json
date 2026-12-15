@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "packageName": "ru.cherry.radio",
+  "channel": "beta",
+  "versionCode": 22,
+  "versionName": "0.3.16",
+  "minSdk": 28,
+  "apk": {
+    "primaryUrl": "https://github.com/azharkov78/cherry-updates/releases/download/radio-v0.3.16/cherry-radio-0.3.16.apk",
+    "alternativeUrl": "",
+    "sha256": "4b1c7c0c72e1f6d92bea3510208344cf4187b48cbd0a3671428c7f0447f33179",
+    "sizeBytes": 1172983
+  },
+  "releaseNotes": "Порядок избранных станций отдельно для FM и онлайн. Крестик очищает поле и закрывает клавиатуру."
+}
