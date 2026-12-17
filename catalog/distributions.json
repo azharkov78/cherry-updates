@@ -6,14 +6,14 @@
       "title": "Cherry Agent",
       "group": "apps",
       "packageName": "ru.cherry.tracker",
-      "versionName": "0.1.155",
-      "versionCode": 156,
+      "versionName": "0.1.156",
+      "versionCode": 157,
       "channel": "stable",
       "minSdk": 28,
       "abis": [],
-      "url": "https://github.com/azharkov78/cherry-updates/releases/download/agent-v0.1.155/cherry-agent-0.1.155.apk",
-      "sizeBytes": 2659991,
-      "sha256": "d381b9f22989b9b71ebdc530d820f522ec58f16d5c36ac56c8d1c4bc057a901a",
+      "url": "https://github.com/azharkov78/cherry-updates/releases/download/agent-v0.1.156/cherry-agent-0.1.156.apk",
+      "sizeBytes": 2664087,
+      "sha256": "26ce31050e674d5afa1c35860dfefdc46df1f62a6d2301ca7f4d5b84e7fb7f95",
       "signerSha256": "02ed664046e41cc037905a83788fcd8111a41a99e358c217f8806b702caaecf3"
     },
     {
@@ -132,14 +132,14 @@
       "title": "Cherry Voice",
       "group": "apps",
       "packageName": "ru.cherry.voicekey",
-      "versionName": "0.6.129",
-      "versionCode": 146,
+      "versionName": "0.6.130",
+      "versionCode": 147,
       "channel": "stable",
       "minSdk": 28,
       "abis": [],
-      "url": "https://github.com/azharkov78/cherry-updates/releases/download/voice-v0.6.129/CherryVoice-0.6.129.apk",
+      "url": "https://github.com/azharkov78/cherry-updates/releases/download/voice-v0.6.130/CherryVoice-0.6.130.apk",
       "sizeBytes": 2061856,
-      "sha256": "2515bc5d135742198d26bf42e750f87cd79a85224bcbd4ce5c24f3061735d76d",
+      "sha256": "9678395172df03459baf29a8d30daa07c10cc208e5d42a14132e79efda739e7b",
       "signerSha256": "f9b3e6102ae767e680720a3a494659a7d1c06d3124c31c198bcc20359ef83342"
     },
     {
@@ -200,8 +200,8 @@
       "title": "ЯМCherry",
       "group": "apps",
       "packageName": "ru.cherry.yam",
-      "versionName": "0.1.0-build114",
-      "versionCode": 114,
+      "versionName": "0.1.0-build115",
+      "versionCode": 115,
       "channel": "stable",
       "minSdk": 28,
       "abis": [
@@ -210,9 +210,9 @@
         "x86",
         "x86_64"
       ],
-      "url": "https://github.com/azharkov78/cherry-updates/releases/download/ym-v0.1.0-build114/YamCherry-0.1.0-build114.apk",
+      "url": "https://github.com/azharkov78/cherry-updates/releases/download/ym-v0.1.0-build115/YamCherry-0.1.0-build115.apk",
       "sizeBytes": 6908373,
-      "sha256": "dea8848c34c67ba77dd1d08d6c0dcadf83c80b0e4028515befcf4c54fc712dfe",
+      "sha256": "f1d13ad94180bc101efcb5d4bb9439d39e9685b7ef6936691d33337f2529b360",
       "signerSha256": "0a12010797dea02b8104a5c628b8862f5d54c9de818f369595b55f6bd0e4b816"
     },
     {
