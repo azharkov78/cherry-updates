@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "packageName": "ru.cherry.yam",
-  "versionCode": 115,
-  "versionName": "0.1.0-build115",
+  "versionCode": 116,
+  "versionName": "0.1.0-build116",
   "channel": "stable",
   "minSdk": 28,
-  "releaseNotes": "Голосовой запрос танцевальной музыки запускает танцевальную волну.",
+  "releaseNotes": "Крупный поиск с Cherry Voice. В аудиокнигах появились ручные закладки и отдельные варианты сохранения на ГУ, в Коллекции Яндекса и на сайте Cherry при наличии совместимых Agent и сервера.",
   "apk": {
-    "primaryUrl": "https://github.com/azharkov78/cherry-updates/releases/download/ym-v0.1.0-build115/YamCherry-0.1.0-build115.apk",
+    "primaryUrl": "https://github.com/azharkov78/cherry-updates/releases/download/ym-v0.1.0-build116/YamCherry-0.1.0-build116.apk",
     "alternativeUrl": "",
-    "sizeBytes": 6908373,
-    "sha256": "f1d13ad94180bc101efcb5d4bb9439d39e9685b7ef6936691d33337f2529b360"
+    "sizeBytes": 6924757,
+    "sha256": "e638bcb439d19856759e3e1026c4f8e223f30f6af34fd875cc892b31df3836b9"
   }
 }
