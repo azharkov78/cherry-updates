@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "packageName": "ru.cherry.voicekey",
-  "versionCode": 148,
+  "versionCode": 149,
   "channel": "stable",
-  "sizeBytes": 2061857,
-  "sha256": "6e8a8523396f1c7af99622c50b41518b065c4ed7fa3d2b1b44e8105892ee0dc1",
-  "url": "https://github.com/azharkov78/cherry-updates/releases/download/voice-v0.6.131/CherryVoice-0.6.131.apk",
-  "version": "0.6.131",
-  "notes": "При отправке маршрута на приборку Voice больше не объявляет его принятым до ответа карты. Для исправления задержек и переключения окон обновите также «Карта на приборке» до 0.2.22 и Яндекс Навигатор до 3.97-cherry.19. Проверено на стенде Android 9. Проверка на физическом ГУ ещё не проводилась."
+  "sizeBytes": 2061859,
+  "sha256": "88dc3e798513ce0489426fa04178813e71a8d0600e2a1003570d5e76adc15937",
+  "url": "https://github.com/azharkov78/cherry-updates/releases/download/voice-v0.6.132/CherryVoice-0.6.132.apk",
+  "version": "0.6.132",
+  "notes": "Вместе с «Картой на приборке» 0.2.24 Voice показывает подтверждение приёма маршрута навигатором, причину отказа или отсутствие ответа за 8 секунд. Передача на основной экран отображается отдельно. Приём запроса не гарантирует построение маршрута. Проверено на стенде Android 9, на физическом ГУ ещё не проверено."
 }
