@@ -240,14 +240,14 @@
       "title": "Cherry Core",
       "group": "apps",
       "packageName": "ru.cherry.core",
-      "versionName": "0.2.0",
-      "versionCode": 2,
+      "versionName": "0.3.0",
+      "versionCode": 3,
       "channel": "beta",
       "minSdk": 28,
       "abis": [],
-      "url": "https://github.com/azharkov78/cherry-updates/releases/download/core-v0.2.0-beta/cherry-core-0.2.0.apk",
-      "sizeBytes": 285602,
-      "sha256": "1663742b55c197a7ec64c620743ec5e5c710e28ac3140f2f2e27ae491937cd1d",
+      "url": "https://github.com/azharkov78/cherry-updates/releases/download/core-v0.3.0-beta/cherry-core-0.3.0.apk",
+      "sizeBytes": 297710,
+      "sha256": "bfb5aa30915fa47bb4a9e162639eb99a3fff8053921534562f99fa78eb11ad10",
       "signerSha256": "e1eb281e6de539a81044e3e18c8bfffab840b4145bf8f75943ed83e13e514727"
     }
   ]
