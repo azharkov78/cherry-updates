@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "packageName": "ru.cherry.yam",
-  "versionCode": 116,
-  "versionName": "0.1.0-build116",
+  "versionCode": 117,
+  "versionName": "0.1.0-build117",
   "channel": "stable",
   "minSdk": 28,
-  "releaseNotes": "Крупный поиск с Cherry Voice. В аудиокнигах появились ручные закладки и отдельные варианты сохранения на ГУ, в Коллекции Яндекса и на сайте Cherry при наличии совместимых Agent и сервера.",
+  "releaseNotes": "Масштаб интерфейса теперь на первом экране настроек. Выберите от 50 до 200% с шагом 10%, посмотрите пример или верните 100% одним нажатием. Во всех темах улучшены контраст и читаемость. Крупнее стали кнопки плеера, меню и поиска. При сильном увеличении панель плеера можно прокручивать.",
   "apk": {
-    "primaryUrl": "https://github.com/azharkov78/cherry-updates/releases/download/ym-v0.1.0-build116/YamCherry-0.1.0-build116.apk",
+    "primaryUrl": "https://github.com/azharkov78/cherry-updates/releases/download/ym-v0.1.0-build117/YamCherry-0.1.0-build117.apk",
     "alternativeUrl": "",
     "sizeBytes": 6924757,
-    "sha256": "e638bcb439d19856759e3e1026c4f8e223f30f6af34fd875cc892b31df3836b9"
+    "sha256": "f4d16c3583c5376a71d78b6590084218d0f46ec737b1333cc56fe54001c8ee8c"
   }
 }
