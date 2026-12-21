@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
   "packageName": "ru.cherry.client",
-  "versionName": "0.1.115",
-  "versionCode": 116,
+  "versionName": "0.1.116",
+  "versionCode": 117,
   "channel": "stable",
   "minSdk": 28,
-  "sourceCommit": "78098a82fd38bd877c6e1ab04880988b785a1d08",
+  "sourceCommit": "9967abb416e49246eaf8761769e0ec5b3a0eb5c7",
   "apk": {
-    "primaryUrl": "https://github.com/azharkov78/cherry-updates/releases/download/remote-v0.1.115/cherry-remote-0.1.115-notifications.apk",
+    "primaryUrl": "https://github.com/azharkov78/cherry-updates/releases/download/remote-v0.1.116/cherry-remote-0.1.116-notifications.apk",
     "alternativeUrl": "",
-    "sha256": "5e74f7cb07067ab3d36f961a95aa751006604817731ff97e4cc0f2fe55d65ac8",
-    "sizeBytes": 21004570
+    "sha256": "805b844dba48e2c19202c34a88cfe871a1f50180eea282f0371fdee59356fde3",
+    "sizeBytes": 21025050
   },
-  "releaseNotes": "Поддержка Cherry: офлайн QR и ссылка Telegram. Обновления из GitHub с сохранением прежних настроек и защиты APK."
+  "releaseNotes": "Обновлён интерфейс Remote. Давление в шинах в барах при наличии данных. Ускорена загрузка состояния StarLine."
 }
