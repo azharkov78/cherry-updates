@@ -6,14 +6,14 @@
       "title": "Cherry Agent",
       "group": "apps",
       "packageName": "ru.cherry.tracker",
-      "versionName": "0.1.156",
-      "versionCode": 157,
+      "versionName": "0.1.157",
+      "versionCode": 158,
       "channel": "stable",
       "minSdk": 28,
       "abis": [],
-      "url": "https://github.com/azharkov78/cherry-updates/releases/download/agent-v0.1.156/cherry-agent-0.1.156.apk",
+      "url": "https://github.com/azharkov78/cherry-updates/releases/download/agent-v0.1.157/cherry-agent-0.1.157.apk",
       "sizeBytes": 2664087,
-      "sha256": "26ce31050e674d5afa1c35860dfefdc46df1f62a6d2301ca7f4d5b84e7fb7f95",
+      "sha256": "989a8b65b6024b2875f684107abe3cda3256c7cd5df35ac1ab40657acd6d9b8d",
       "signerSha256": "02ed664046e41cc037905a83788fcd8111a41a99e358c217f8806b702caaecf3"
     },
     {

@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
   "packageName": "ru.cherry.tracker",
-  "versionName": "0.1.156",
-  "versionCode": 157,
+  "versionName": "0.1.157",
+  "versionCode": 158,
   "channel": "stable",
   "minSdk": 28,
-  "sourceCommit": "9858a7780bf84107f10c8d04fc4ae7b38eca6bd6",
+  "sourceCommit": "1e69920398bfe91062df84b91d9e1e4d5257aed8",
   "apk": {
-    "primaryUrl": "https://github.com/azharkov78/cherry-updates/releases/download/agent-v0.1.156/cherry-agent-0.1.156.apk",
+    "primaryUrl": "https://github.com/azharkov78/cherry-updates/releases/download/agent-v0.1.157/cherry-agent-0.1.157.apk",
     "alternativeUrl": "",
-    "sha256": "26ce31050e674d5afa1c35860dfefdc46df1f62a6d2301ca7f4d5b84e7fb7f95",
+    "sha256": "989a8b65b6024b2875f684107abe3cda3256c7cd5df35ac1ab40657acd6d9b8d",
     "sizeBytes": 2664087
   },
-  "releaseNotes": "При сбое проверки обновлений Agent показывает причину. В Дистрибутивах и Карте на приборке видны ошибки загрузки каталога."
+  "releaseNotes": "При наличии данных Cherry Inside Agent передаёт давление, температуру и предупреждения по каждому колесу, а также показатели короткой и длительной поездок. Доступность зависит от комплектации и настроек передачи датчиков."
 }
