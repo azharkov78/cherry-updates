@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "versionName": "0.1.47",
-  "versionCode": 48,
+  "versionName": "0.1.48",
+  "versionCode": 49,
   "packageName": "ru.cherry.launcher",
   "channel": "stable",
   "minSdk": 28,
-  "releaseNotes": "Поддержка Cherry со ссылкой Telegram и офлайн QR-кодом. Обновления переведены на GitHub. Поддержка DAB API 2 Cherry Inside 83. Физический ГУ предстоит проверить.",
+  "releaseNotes": "На ГУ G6SH T18FL3 Cherry Launcher сообщает о готовности домашнего экрана после первого кадра. Это должно сократить ожидание на заставке Welcome при холодном запуске, если Cherry выбран домашним экраном по умолчанию. На физическом ГУ пока не проверено.",
   "apk": {
-    "primaryUrl": "https://github.com/azharkov78/cherry-updates/releases/download/launcher-v0.1.47/cherry-launcher-0.1.47.apk",
-    "sizeBytes": 1660177,
-    "sha256": "b5f0d2e4de976e49dd6c66dcc579783540ed4e97bb9b7fdf723a804756305376",
+    "primaryUrl": "https://github.com/azharkov78/cherry-updates/releases/download/launcher-v0.1.48/cherry-launcher-0.1.48.apk",
+    "sizeBytes": 1668369,
+    "sha256": "09a6bc7fc91eff8235d5ddc2dc5723efee603158d92975a7223a272b599e8a89",
     "alternativeUrl": ""
   }
 }
