@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "versionName": "0.1.49",
-  "versionCode": 50,
+  "versionName": "0.1.50",
+  "versionCode": 51,
   "packageName": "ru.cherry.launcher",
   "channel": "stable",
   "minSdk": 28,
-  "releaseNotes": "Исправлено восстановление при холодной загрузке ГУ G6SH T18FL3. Если Cherry выбран домашним экраном, он повторно подключается к службе Desay при задержке. Прерывания запуска больше не расходуют попытки отправки сигнала для снятия заставки Welcome. Проверка на физическом ГУ ещё предстоит.",
+  "releaseNotes": "В настройках Launcher откройте «Домашний экран Android» и нажмите «Восстановить выбор лаунчера» или «Добавить Cherry и выбрать лаунчер». Выберите Cherry Launcher и нажмите «Всегда». Установка обновления сама не меняет домашний экран. На физическом ГУ ещё не проверено.",
   "apk": {
-    "primaryUrl": "https://github.com/azharkov78/cherry-updates/releases/download/launcher-v0.1.49/cherry-launcher-0.1.49.apk",
+    "primaryUrl": "https://github.com/azharkov78/cherry-updates/releases/download/launcher-v0.1.50/cherry-launcher-0.1.50.apk",
     "sizeBytes": 1672465,
-    "sha256": "676085f4a61463cfe0ae54c776503f2ead575430f7bb9b1c0155f5141bded1f8",
+    "sha256": "47683b17935d2a46f362a64052409caffe5c233a1ca84a5392479010ca2abf8c",
     "alternativeUrl": ""
   }
 }
