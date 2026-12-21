@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
   "packageName": "ru.cherry.client",
-  "versionName": "0.1.116",
-  "versionCode": 117,
+  "versionName": "0.1.117",
+  "versionCode": 118,
   "channel": "stable",
   "minSdk": 28,
-  "sourceCommit": "9967abb416e49246eaf8761769e0ec5b3a0eb5c7",
+  "sourceCommit": "a657284979b5a3c4884042dbd477bba913788d86",
   "apk": {
-    "primaryUrl": "https://github.com/azharkov78/cherry-updates/releases/download/remote-v0.1.116/cherry-remote-0.1.116-notifications.apk",
+    "primaryUrl": "https://github.com/azharkov78/cherry-updates/releases/download/remote-v0.1.117/cherry-remote-0.1.117-notifications.apk",
     "alternativeUrl": "",
-    "sha256": "805b844dba48e2c19202c34a88cfe871a1f50180eea282f0371fdee59356fde3",
+    "sha256": "f1d861debc5ec048cdf637b8410f05955b61a5caf2930b257d5bdf6dcb704bb3",
     "sizeBytes": 21025050
   },
-  "releaseNotes": "Обновлён интерфейс Remote. Давление в шинах в барах при наличии данных. Ускорена загрузка состояния StarLine."
+  "releaseNotes": "На верхней панели появилась кнопка «Шины». Давление в барах и температура по колёсам. Поддержка вложенных показаний TPMS от ГУ. Если данных нет, карточка объясняет причину."
 }
