@@ -21,16 +21,16 @@
       "title": "Яндекс Навигатор 3.97",
       "group": "navigation",
       "packageName": "ru.cherry.navigation",
-      "versionName": "3.97-cherry.18",
-      "versionCode": 3974871,
+      "versionName": "3.97-cherry.19",
+      "versionCode": 3974872,
       "channel": "stable",
       "minSdk": 17,
       "abis": [
         "arm64-v8a"
       ],
-      "url": "https://github.com/azharkov78/cherry-updates/releases/download/cherry-navigation-v3.97-cherry.18/Cherry-Navigation-3.97-cherry.18-arm64.apk",
+      "url": "https://github.com/azharkov78/cherry-updates/releases/download/cherry-navigation-v3.97-cherry.19/Cherry-Navigation-3.97-cherry.19-arm64.apk",
       "sizeBytes": 107249143,
-      "sha256": "22cda0db1028525ff2857f7a46d310a34e58b68c90d0109b7c6c6ba2153539b5",
+      "sha256": "54dca99711456e089dbd0b0fb49d5a987a5e8c931106b6f95db25f95f0621ffb",
       "signerSha256": "a55851b487e2ff6ec71cc207149487b5bbebe01b3bbf2d8a227fd4ac6d096b07"
     },
     {
@@ -132,14 +132,14 @@
       "title": "Cherry Voice",
       "group": "apps",
       "packageName": "ru.cherry.voicekey",
-      "versionName": "0.6.130",
-      "versionCode": 147,
+      "versionName": "0.6.131",
+      "versionCode": 148,
       "channel": "stable",
       "minSdk": 28,
       "abis": [],
-      "url": "https://github.com/azharkov78/cherry-updates/releases/download/voice-v0.6.130/CherryVoice-0.6.130.apk",
-      "sizeBytes": 2061856,
-      "sha256": "9678395172df03459baf29a8d30daa07c10cc208e5d42a14132e79efda739e7b",
+      "url": "https://github.com/azharkov78/cherry-updates/releases/download/voice-v0.6.131/CherryVoice-0.6.131.apk",
+      "sizeBytes": 2061857,
+      "sha256": "6e8a8523396f1c7af99622c50b41518b065c4ed7fa3d2b1b44e8105892ee0dc1",
       "signerSha256": "f9b3e6102ae767e680720a3a494659a7d1c06d3124c31c198bcc20359ef83342"
     },
     {
