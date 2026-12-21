@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "packageName": "ru.cherry.yam",
-  "versionCode": 119,
-  "versionName": "0.1.0-build119",
+  "versionCode": 120,
+  "versionName": "0.1.0-build120",
   "channel": "stable",
   "minSdk": 28,
-  "releaseNotes": "В разделе «Оформление» можно продлить фон под левую панель и отдельно скрывать навигацию в заставке и обычных клипах.",
+  "releaseNotes": "Настройки → Кнопка мультимедиа. На G6SH с Android 9 нота слева открывает ЯМCherry, если штатный плеер скрыт. Для первого подключения установите отдельный модуль и выдайте доступ к журналу через ADB.",
   "apk": {
-    "primaryUrl": "https://github.com/azharkov78/cherry-updates/releases/download/ym-v0.1.0-build119/YamCherry-0.1.0-build119.apk",
+    "primaryUrl": "https://github.com/azharkov78/cherry-updates/releases/download/ym-v0.1.0-build120/YamCherry-0.1.0-build120.apk",
     "alternativeUrl": "",
-    "sizeBytes": 6924757,
-    "sha256": "8c864fde64602a6f95b4a533cfe9ed32aacb67e9a4561e936e802f93483af471"
+    "sizeBytes": 6937113,
+    "sha256": "96534b6b4a1c96e6fbbd9502ca80c5435cd7769f27ad6ee10cbcbdfe37cea540"
   }
 }
