@@ -5,14 +5,14 @@
     "title": "Карта на приборке",
     "group": "navigation",
     "packageName": "ru.yandex.yandexnavi",
-    "versionName": "0.2.22",
-    "versionCode": 24,
+    "versionName": "0.2.23",
+    "versionCode": 25,
     "channel": "stable",
     "minSdk": 28,
     "abis": [],
-    "url": "https://github.com/azharkov78/cherry-updates/releases/download/cluster-window-v0.2.22/cherry-cluster-window-0.2.22.apk",
-    "sizeBytes": 754445,
-    "sha256": "8e8b34756d82a0c840f43aa1abfaf74203076d036ee2a766c1d14313c26be21a",
+    "url": "https://github.com/azharkov78/cherry-updates/releases/download/cluster-window-v0.2.23/cherry-cluster-window-0.2.23.apk",
+    "sizeBytes": 758541,
+    "sha256": "cccd1efdb387bbafca45fc06693077f09df87b66230dfb123156e8173d22c5ed",
     "signerSha256": "0cacfea9b35c5547264bc674a1dc4c1378d106fbcfdf5ff812f270246cf6cd14"
   }
 }
