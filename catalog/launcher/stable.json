@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "versionName": "0.1.50",
-  "versionCode": 51,
+  "versionName": "0.1.51",
+  "versionCode": 52,
   "packageName": "ru.cherry.launcher",
   "channel": "stable",
   "minSdk": 28,
-  "releaseNotes": "В настройках Launcher откройте «Домашний экран Android» и нажмите «Восстановить выбор лаунчера» или «Добавить Cherry и выбрать лаунчер». Выберите Cherry Launcher и нажмите «Всегда». Установка обновления сама не меняет домашний экран. На физическом ГУ ещё не проверено.",
+  "releaseNotes": "В меню «Приложения» нажмите «Изменить список», чтобы скрыть лишние ярлыки или вернуть их. Избранное остаётся на главном экране. Добавлены отдельные иконки для десяти штатных ярлыков Desay при наличии ресурсов на ГУ. Проверено на модели Android 9, на физическом ГУ ещё не проверено.",
   "apk": {
-    "primaryUrl": "https://github.com/azharkov78/cherry-updates/releases/download/launcher-v0.1.50/cherry-launcher-0.1.50.apk",
-    "sizeBytes": 1672465,
-    "sha256": "47683b17935d2a46f362a64052409caffe5c233a1ca84a5392479010ca2abf8c",
+    "primaryUrl": "https://github.com/azharkov78/cherry-updates/releases/download/launcher-v0.1.51/cherry-launcher-0.1.51.apk",
+    "sizeBytes": 1684753,
+    "sha256": "03040e8175417abea07f7f65bd7de932907c919fc968e55afdd6d5e0678fa295",
     "alternativeUrl": ""
   }
 }
