@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "versionName": "0.1.52",
-  "versionCode": 53,
+  "versionName": "0.1.53",
+  "versionCode": 54,
   "packageName": "ru.cherry.launcher",
   "channel": "stable",
   "minSdk": 28,
-  "releaseNotes": "На экране «Автомобиль» у каждого колеса показаны давление в барах и температура в °C. Прочерк означает, что свежих данных нет. Восклицательный знак появляется при предупреждении TPMS от автомобиля. В настройках появился переключатель «Анимация обоев» для трёх встроенных тем. По умолчанию анимация выключена. Проверено на модели Android 9. Физическое ГУ ещё не проверено.",
+  "releaseNotes": "Включите «Настройки → Анимация обоев». В «Полярной ночи» движется северное сияние, на «Янтарном перевале» плывут облака, в «Тайге» движутся туман и вода. Все три видео встроены и работают без интернета и звука. Прежний выбор сохранён. На физическом ГУ ещё не проверено.",
   "apk": {
-    "primaryUrl": "https://github.com/azharkov78/cherry-updates/releases/download/launcher-v0.1.52/cherry-launcher-0.1.52.apk",
-    "sizeBytes": 1692945,
-    "sha256": "212530dc45ea30496a754e079145fd73cbd37d52e241933df6e838b875547000",
+    "primaryUrl": "https://github.com/azharkov78/cherry-updates/releases/download/launcher-v0.1.53/cherry-launcher-0.1.53.apk",
+    "sizeBytes": 11191784,
+    "sha256": "54cf37680b21a92d14c5b54954252f37b46158e44cba0af2891d9dc65001470c",
     "alternativeUrl": ""
   }
 }
