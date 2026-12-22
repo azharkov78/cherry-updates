@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "channel": "stable",
+  "packageName": "ru.cherry.voicekey.lite",
+  "version": "0.1.1",
+  "versionCode": 2,
+  "minSdk": 28,
+  "sizeBytes": 15817197,
+  "sha256": "b558945f9f840750cf1e57c2aeb931d5f90051a612a9136b0d4c1c5b66e328fd",
+  "url": "https://github.com/azharkov78/cherry-updates/releases/download/voice-lite-v0.1.1/CherryVoiceLite-0.1.1.apk",
+  "notes": "В меню «Навигатор» можно открыть установленный Яндекс Навигатор 3.97 Cherry, запросить показ маршрута или его завершение с подтверждением. Голосовая команда «Покажи маршрут». Выбор и запуск — на экране Яндекса. Агент не требуется. На физическом ГУ не проверено."
+}
