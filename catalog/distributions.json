@@ -200,8 +200,8 @@
       "title": "ЯМCherry",
       "group": "apps",
       "packageName": "ru.cherry.yam",
-      "versionName": "0.1.0-build120",
-      "versionCode": 120,
+      "versionName": "0.1.0-build121",
+      "versionCode": 121,
       "channel": "stable",
       "minSdk": 28,
       "abis": [
@@ -210,9 +210,9 @@
         "x86",
         "x86_64"
       ],
-      "url": "https://github.com/azharkov78/cherry-updates/releases/download/ym-v0.1.0-build120/YamCherry-0.1.0-build120.apk",
-      "sizeBytes": 6937113,
-      "sha256": "96534b6b4a1c96e6fbbd9502ca80c5435cd7769f27ad6ee10cbcbdfe37cea540",
+      "url": "https://github.com/azharkov78/cherry-updates/releases/download/ym-v0.1.0-build121/YamCherry-0.1.0-build121.apk",
+      "sizeBytes": 6953497,
+      "sha256": "ed18e93a5ef7e1702b2b02af94f8a743d50b3cf058a408391f27442c14033446",
       "signerSha256": "0a12010797dea02b8104a5c628b8862f5d54c9de818f369595b55f6bd0e4b816"
     },
     {

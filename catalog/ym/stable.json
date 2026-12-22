@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "packageName": "ru.cherry.yam",
-  "versionCode": 120,
-  "versionName": "0.1.0-build120",
+  "versionCode": 121,
+  "versionName": "0.1.0-build121",
   "channel": "stable",
   "minSdk": 28,
-  "releaseNotes": "Настройки → Кнопка мультимедиа. На G6SH с Android 9 нота слева открывает ЯМCherry, если штатный плеер скрыт. Для первого подключения установите отдельный модуль и выдайте доступ к журналу через ADB.",
+  "releaseNotes": "Моя волна быстрее продолжает воспроизведение при повторяющихся подборках. Если Яндекс не предлагает ничего нового, плеер может выбрать давно знакомую песню из выдачи. Текущая очередь, последние десять треков и дизлайки исключены. Исправлено долгое ожидание в конце очереди и убрано ложное предупреждение при фоновой подкачке.",
   "apk": {
-    "primaryUrl": "https://github.com/azharkov78/cherry-updates/releases/download/ym-v0.1.0-build120/YamCherry-0.1.0-build120.apk",
+    "primaryUrl": "https://github.com/azharkov78/cherry-updates/releases/download/ym-v0.1.0-build121/YamCherry-0.1.0-build121.apk",
     "alternativeUrl": "",
-    "sizeBytes": 6937113,
-    "sha256": "96534b6b4a1c96e6fbbd9502ca80c5435cd7769f27ad6ee10cbcbdfe37cea540"
+    "sizeBytes": 6953497,
+    "sha256": "ed18e93a5ef7e1702b2b02af94f8a743d50b3cf058a408391f27442c14033446"
   }
 }
