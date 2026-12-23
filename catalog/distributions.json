@@ -21,16 +21,16 @@
       "title": "Яндекс Навигатор 3.97",
       "group": "navigation",
       "packageName": "ru.cherry.navigation",
-      "versionName": "3.97-cherry.21",
-      "versionCode": 3974874,
+      "versionName": "3.97-cherry.22",
+      "versionCode": 3974875,
       "channel": "stable",
       "minSdk": 17,
       "abis": [
         "arm64-v8a"
       ],
-      "url": "https://github.com/azharkov78/cherry-updates/releases/download/cherry-navigation-v3.97-cherry.21/Cherry-Navigation-3.97-cherry.21-arm64.apk",
+      "url": "https://github.com/azharkov78/cherry-updates/releases/download/cherry-navigation-v3.97-cherry.22/Cherry-Navigation-3.97-cherry.22-arm64.apk",
       "sizeBytes": 120343436,
-      "sha256": "4476fc45dd654ba6366fbc52812ae8856aebf29e4f5e3a2839dc44201123e19c",
+      "sha256": "b0f70d41c6d7fe96382f4054d8f514f95e0d754534c7eec931e57d68db30c123",
       "signerSha256": "a55851b487e2ff6ec71cc207149487b5bbebe01b3bbf2d8a227fd4ac6d096b07"
     },
     {
