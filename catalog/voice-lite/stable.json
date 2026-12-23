@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "channel": "stable",
   "packageName": "ru.cherry.voicekey.lite",
-  "version": "0.1.1",
-  "versionCode": 2,
+  "version": "0.1.3",
+  "versionCode": 4,
   "minSdk": 28,
-  "sizeBytes": 15817197,
-  "sha256": "b558945f9f840750cf1e57c2aeb931d5f90051a612a9136b0d4c1c5b66e328fd",
-  "url": "https://github.com/azharkov78/cherry-updates/releases/download/voice-lite-v0.1.1/CherryVoiceLite-0.1.1.apk",
-  "notes": "В меню «Навигатор» можно открыть установленный Яндекс Навигатор 3.97 Cherry, запросить показ маршрута или его завершение с подтверждением. Голосовая команда «Покажи маршрут». Выбор и запуск — на экране Яндекса. Агент не требуется. На физическом ГУ не проверено."
+  "sizeBytes": 15821292,
+  "sha256": "bfff663daa7b2116980ffc37ac69c9dabdcd6b2c8d82850fe476c4c44609f1a4",
+  "url": "https://github.com/azharkov78/cherry-updates/releases/download/voice-lite-v0.1.3/CherryVoiceLite-0.1.3.apk",
+  "notes": "Что нового с версии 0.1.1\n\n• Кнопка VR на руле. В настройках можно назначить Алису или Voice Lite на двойное нажатие. По умолчанию одно нажатие сразу запускает Lite.\n\n• Lite передаёт вызов Алисы в Яндекс Навигатор 3.97 Cherry, когда карта открыта на основном экране. Совместную работу с кнопкой VR в Cherry Inside ещё нужно проверить на автомобиле.\n\n• Два канала обновлений. В настройках откройте «Сервис и диагностика» и выберите «Стабильный» или «Тестовый». По умолчанию выбран стабильный. При возврате с тестового канала версия не понижается."
 }
