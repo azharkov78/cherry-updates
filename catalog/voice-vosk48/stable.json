@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "packageName": "ru.cherry.voicestt",
-  "versionCode": 9,
-  "versionName": "1.0.8",
+  "versionCode": 10,
+  "versionName": "1.0.9",
   "channel": "stable",
-  "sizeBytes": 38667630,
-  "sha256": "1249356fea64067a370716484db8e0f3372ab587cc1012e16a202670c312d140",
-  "url": "https://github.com/azharkov78/cherry-updates/releases/download/voice-vosk48-v1.0.8/CherryVoice-Vosk-1.0.8.apk",
-  "notes": "Vosk 48 1.0.8\n\nИсправили распознавание команды „Поставь температуру двадцать два градуса“ для водителя. Файлы модели не изменились."
+  "sizeBytes": 38667629,
+  "sha256": "8604d53f56a6af252841f932c90903766ebb622bf804922225ab8647b01c47e4",
+  "url": "https://github.com/azharkov78/cherry-updates/releases/download/voice-vosk48-v1.0.9/CherryVoice-Vosk-1.0.9.apk",
+  "notes": "Обязательно обновите пакет Vosk 48 до 1.0.9 в настройках распознавания.\n\n• Добавили команды из справки для обогрева сидений, вентилятора и панорамной шторы.\n• Теперь можно сказать „Включи подогрев водителю“, „Выключи обогрев пассажиру“ или „Поставь вентилятор на третий уровень“.\n• Без уточнения места обогрев сиденья относится к водителю."
 }

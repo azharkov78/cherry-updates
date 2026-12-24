@@ -132,14 +132,14 @@
       "title": "Cherry Voice",
       "group": "apps",
       "packageName": "ru.cherry.voicekey",
-      "versionName": "0.6.134",
-      "versionCode": 151,
+      "versionName": "0.6.135",
+      "versionCode": 152,
       "channel": "stable",
       "minSdk": 28,
       "abis": [],
-      "url": "https://github.com/azharkov78/cherry-updates/releases/download/voice-v0.6.134/CherryVoice-0.6.134.apk",
-      "sizeBytes": 2065953,
-      "sha256": "f9b0be5b24168fa119378acf95d13174b3a599f1328e63a74e7b5ccc5b9d256b",
+      "url": "https://github.com/azharkov78/cherry-updates/releases/download/voice-v0.6.135/CherryVoice-0.6.135.apk",
+      "sizeBytes": 2065952,
+      "sha256": "fffeb6802fe733901a03b1a71c863e6050013b639fa36c173927b6a10ba682dd",
       "signerSha256": "f9b3e6102ae767e680720a3a494659a7d1c06d3124c31c198bcc20359ef83342"
     },
     {
@@ -162,8 +162,8 @@
       "title": "Облегчённый Vosk 48 · +265 команд",
       "group": "apps",
       "packageName": "ru.cherry.voicestt",
-      "versionName": "1.0.8",
-      "versionCode": 9,
+      "versionName": "1.0.9",
+      "versionCode": 10,
       "channel": "stable",
       "minSdk": 28,
       "abis": [
@@ -172,9 +172,9 @@
         "x86",
         "x86_64"
       ],
-      "url": "https://github.com/azharkov78/cherry-updates/releases/download/voice-vosk48-v1.0.8/CherryVoice-Vosk-1.0.8.apk",
-      "sizeBytes": 38667630,
-      "sha256": "1249356fea64067a370716484db8e0f3372ab587cc1012e16a202670c312d140",
+      "url": "https://github.com/azharkov78/cherry-updates/releases/download/voice-vosk48-v1.0.9/CherryVoice-Vosk-1.0.9.apk",
+      "sizeBytes": 38667629,
+      "sha256": "8604d53f56a6af252841f932c90903766ebb622bf804922225ab8647b01c47e4",
       "signerSha256": "f9b3e6102ae767e680720a3a494659a7d1c06d3124c31c198bcc20359ef83342"
     },
     {
