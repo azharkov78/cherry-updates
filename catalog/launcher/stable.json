@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "versionName": "0.1.54",
-  "versionCode": 55,
+  "versionName": "0.1.55",
+  "versionCode": 56,
   "packageName": "ru.cherry.launcher",
   "channel": "stable",
   "minSdk": 28,
-  "releaseNotes": "В «Настройки → Антирадар → Стрелка → На приборке с Яндексом» можно включить показ предупреждений поверх карты. Выберите положение, размер и цвет карточки с предпросмотром. Лимит берётся из уведомления «Стрелки», текущую скорость автомобиля можно включить отдельно. Нужны уведомления «Стрелки» и Cherry Inside API 8. По умолчанию показ выключен. На физическом ГУ ещё не проверено.",
+  "releaseNotes": "В «Настройки → Антирадар → Стрелка → На приборке с Яндексом» появилась точная настройка положения карточки. Стрелками можно опустить предупреждение ниже служебной строки. Удержание ускоряет перемещение. Кнопка «В центр» выравнивает карточку по обеим осям. Прежнее положение сохраняется. Новая регулировка на физическом ГУ ещё не проверена.",
   "apk": {
-    "primaryUrl": "https://github.com/azharkov78/cherry-updates/releases/download/launcher-v0.1.54/cherry-launcher-0.1.54.apk",
-    "sizeBytes": 11220456,
-    "sha256": "24ed9b759ec892819c9e899c873e5e65cf6ae1cecc9bde8b8d90ff247e55118f",
+    "primaryUrl": "https://github.com/azharkov78/cherry-updates/releases/download/launcher-v0.1.55/cherry-launcher-0.1.55.apk",
+    "sizeBytes": 11228648,
+    "sha256": "aad8adb0f652a1d5167f19278c8f2f13a1b9b15b80847eb8e34532b92db42cd0",
     "alternativeUrl": ""
   }
 }
