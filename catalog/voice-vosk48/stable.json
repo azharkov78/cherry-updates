@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "packageName": "ru.cherry.voicestt",
+  "versionCode": 9,
+  "versionName": "1.0.8",
+  "channel": "stable",
+  "sizeBytes": 38667630,
+  "sha256": "1249356fea64067a370716484db8e0f3372ab587cc1012e16a202670c312d140",
+  "url": "https://github.com/azharkov78/cherry-updates/releases/download/voice-vosk48-v1.0.8/CherryVoice-Vosk-1.0.8.apk",
+  "notes": "Vosk 48 1.0.8\n\nИсправили распознавание команды „Поставь температуру двадцать два градуса“ для водителя. Файлы модели не изменились."
+}
