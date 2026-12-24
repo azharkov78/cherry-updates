@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
   "packageName": "ru.cherry.client",
-  "versionName": "0.1.117",
-  "versionCode": 118,
+  "versionName": "0.1.118",
+  "versionCode": 119,
   "channel": "stable",
   "minSdk": 28,
-  "sourceCommit": "a657284979b5a3c4884042dbd477bba913788d86",
+  "sourceCommit": "31d986454558e20fe2f933488171f25e15752794",
   "apk": {
-    "primaryUrl": "https://github.com/azharkov78/cherry-updates/releases/download/remote-v0.1.117/cherry-remote-0.1.117-notifications.apk",
+    "primaryUrl": "https://github.com/azharkov78/cherry-updates/releases/download/remote-v0.1.118/cherry-remote-0.1.118-notifications.apk",
     "alternativeUrl": "",
-    "sha256": "f1d861debc5ec048cdf637b8410f05955b61a5caf2930b257d5bdf6dcb704bb3",
-    "sizeBytes": 21025050
+    "sha256": "cfe22b2c9198d930644cd39be0541c9745e00532160a55c435fd597c7895b8a3",
+    "sizeBytes": 21037338
   },
-  "releaseNotes": "На верхней панели появилась кнопка «Шины». Давление в барах и температура по колёсам. Поддержка вложенных показаний TPMS от ГУ. Если данных нет, карточка объясняет причину."
+  "releaseNotes": "Принимайте точки и координаты через «Поделиться» из Яндекс.Карт и Навигатора. Проверьте автомобиль и нажмите «Отправить в автомобиль». Если ссылка не содержит точных координат, уточните адрес вручную."
 }
