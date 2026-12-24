@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "versionName": "0.1.53",
-  "versionCode": 54,
+  "versionName": "0.1.54",
+  "versionCode": 55,
   "packageName": "ru.cherry.launcher",
   "channel": "stable",
   "minSdk": 28,
-  "releaseNotes": "Включите «Настройки → Анимация обоев». В «Полярной ночи» движется северное сияние, на «Янтарном перевале» плывут облака, в «Тайге» движутся туман и вода. Все три видео встроены и работают без интернета и звука. Прежний выбор сохранён. На физическом ГУ ещё не проверено.",
+  "releaseNotes": "В «Настройки → Антирадар → Стрелка → На приборке с Яндексом» можно включить показ предупреждений поверх карты. Выберите положение, размер и цвет карточки с предпросмотром. Лимит берётся из уведомления «Стрелки», текущую скорость автомобиля можно включить отдельно. Нужны уведомления «Стрелки» и Cherry Inside API 8. По умолчанию показ выключен. На физическом ГУ ещё не проверено.",
   "apk": {
-    "primaryUrl": "https://github.com/azharkov78/cherry-updates/releases/download/launcher-v0.1.53/cherry-launcher-0.1.53.apk",
-    "sizeBytes": 11191784,
-    "sha256": "54cf37680b21a92d14c5b54954252f37b46158e44cba0af2891d9dc65001470c",
+    "primaryUrl": "https://github.com/azharkov78/cherry-updates/releases/download/launcher-v0.1.54/cherry-launcher-0.1.54.apk",
+    "sizeBytes": 11220456,
+    "sha256": "24ed9b759ec892819c9e899c873e5e65cf6ae1cecc9bde8b8d90ff247e55118f",
     "alternativeUrl": ""
   }
 }
