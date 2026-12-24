@@ -68,14 +68,14 @@
       "title": "Cherry Launcher",
       "group": "apps",
       "packageName": "ru.cherry.launcher",
-      "versionName": "0.1.56",
-      "versionCode": 57,
+      "versionName": "0.1.57",
+      "versionCode": 58,
       "channel": "stable",
       "minSdk": 28,
       "abis": [],
-      "url": "https://github.com/azharkov78/cherry-updates/releases/download/launcher-v0.1.56/cherry-launcher-0.1.56.apk",
+      "url": "https://github.com/azharkov78/cherry-updates/releases/download/launcher-v0.1.57/cherry-launcher-0.1.57.apk",
       "sizeBytes": 11236840,
-      "sha256": "6c34e16daaf4903ea7d4d575f6fc3bc2d0592898620713a0cd1125f9ca88e328",
+      "sha256": "170c48da00a5e84f7c666f119233380d3941d8f60bbea6ddb5577c28b7af9009",
       "signerSha256": "acd2ec4df084adf826486c52e5aea7aca9389bc5875af4bd065b3f155a0cca3f"
     },
     {
