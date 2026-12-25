@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
   "packageName": "ru.cherry.tracker",
-  "versionName": "0.1.158",
-  "versionCode": 159,
+  "versionName": "0.1.159",
+  "versionCode": 160,
   "channel": "stable",
   "minSdk": 28,
-  "sourceCommit": "e812c783c72d1bab837ff45fc737c4542a67bdd4",
+  "sourceCommit": "65ae8d086107f0a684ae03563da67ae9a1df7e9d",
   "apk": {
-    "primaryUrl": "https://github.com/azharkov78/cherry-updates/releases/download/agent-v0.1.158/cherry-agent-0.1.158.apk",
+    "primaryUrl": "https://github.com/azharkov78/cherry-updates/releases/download/agent-v0.1.159/cherry-agent-0.1.159.apk",
     "alternativeUrl": "",
-    "sha256": "fd88bc7d4ea74ec97829b9b830d3c49b44cfd633e527dd9ea3aaec9581822399",
+    "sha256": "906da557f49a8a63b2c96c3905ca1faecd8c3de9778135ad4ba795402f49cb6f",
     "sizeBytes": 2664087
   },
-  "releaseNotes": "Исправлена проверка правил по звуку. Видны последние показания Android, Bluetooth и радио. После ошибки чтения медиасессий Agent повторяет попытку. Правило продолжает только приостановленную ЯВолну."
+  "releaseNotes": "Точка из Remote: при разрешённых командах Agent чаще отправляет свежие данные на сайт, в том числе на стоянке, и ставит их первыми в очереди."
 }
