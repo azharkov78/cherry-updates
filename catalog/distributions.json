@@ -249,6 +249,26 @@
       "sizeBytes": 439985,
       "sha256": "161adca768599b7e282577619dc4452489c8b37a9c3cd21b6358f4def6f4ed91",
       "signerSha256": "e1eb281e6de539a81044e3e18c8bfffab840b4145bf8f75943ed83e13e514727"
+    },
+    {
+      "id": "open-headunit",
+      "title": "Open Headunit",
+      "group": "navigation",
+      "packageName": "com.andrerinas.headunitrevived",
+      "versionName": "4.2.2",
+      "versionCode": 133,
+      "channel": "stable",
+      "minSdk": 16,
+      "abis": [
+        "arm64-v8a",
+        "armeabi-v7a",
+        "x86",
+        "x86_64"
+      ],
+      "url": "https://github.com/azharkov78/cherry-updates/releases/download/open-headunit-v4.2.2/com.andrerinas.headunitrevived_4.2.2.apk",
+      "sizeBytes": 23210189,
+      "sha256": "fef1e643cdc6a820cb848b2987bed7d67d1f9ba95a42a5e226f467161357a810",
+      "signerSha256": "615bc3c7a74839918d01517e49397f503a5473f89266af55a26d485c1e86155d"
     }
   ]
 }
