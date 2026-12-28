@@ -132,14 +132,14 @@
       "title": "Cherry Voice",
       "group": "apps",
       "packageName": "ru.cherry.voicekey",
-      "versionName": "0.6.136",
-      "versionCode": 153,
-      "channel": "stable",
+      "versionName": "0.6.137",
+      "versionCode": 154,
+      "channel": "beta",
       "minSdk": 28,
       "abis": [],
-      "url": "https://github.com/azharkov78/cherry-updates/releases/download/voice-v0.6.136/CherryVoice-0.6.136.apk",
+      "url": "https://github.com/azharkov78/cherry-updates/releases/download/voice-v0.6.137-beta/CherryVoice-0.6.137.apk",
       "sizeBytes": 2065952,
-      "sha256": "008853977d959b241f0aa17166432c33237ec98d5820ff9fa9197fb9907ee7cf",
+      "sha256": "ea866c2f5de00c58e3151de1218c553db2766fede4a293f52145ad03a6006781",
       "signerSha256": "f9b3e6102ae767e680720a3a494659a7d1c06d3124c31c198bcc20359ef83342"
     },
     {
@@ -269,6 +269,23 @@
       "sizeBytes": 23210189,
       "sha256": "fef1e643cdc6a820cb848b2987bed7d67d1f9ba95a42a5e226f467161357a810",
       "signerSha256": "615bc3c7a74839918d01517e49397f503a5473f89266af55a26d485c1e86155d"
+    },
+    {
+      "id": "tinyasr-ru",
+      "title": "TinyASR RU для Cherry Voice",
+      "group": "apps",
+      "packageName": "ru.cherry.tiny",
+      "versionName": "0.1.0",
+      "versionCode": 1,
+      "channel": "beta",
+      "minSdk": 28,
+      "abis": [
+        "arm64-v8a"
+      ],
+      "url": "https://github.com/azharkov78/cherry-updates/releases/download/tinyasr-ru-v0.1.0-beta/TinyASR-RU-0.1.0.apk",
+      "sizeBytes": 35820202,
+      "sha256": "9acfdef73674b751285792e87568285397ae2ce228ade60f935a4233f4c376cc",
+      "signerSha256": "f9b3e6102ae767e680720a3a494659a7d1c06d3124c31c198bcc20359ef83342"
     }
   ]
 }
