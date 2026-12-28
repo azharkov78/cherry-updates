@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "channel": "beta",
   "packageName": "ru.cherry.voicekey.lite",
-  "version": "0.1.9",
-  "versionCode": 10,
+  "version": "0.1.10",
+  "versionCode": 11,
   "minSdk": 28,
-  "sizeBytes": 15825387,
-  "sha256": "ac62df4280d22e26bbe073f929d83918c1ef2f30c234069c9bcdb809f57c9e1c",
-  "url": "https://github.com/azharkov78/cherry-updates/releases/download/voice-lite-v0.1.9-beta/CherryVoiceLite-0.1.9-beta.apk",
-  "notes": "Cherry Voice Lite 0.1.9 · тестовая версия\n\n• Кнопка VR запрашивает активацию Алисы без текста на экране запущенного Навигатора. Принудительный запуск на главном экране убран.\n• В настройках Lite выберите одиночное и двойное действие и интервал 500, 650, 800 или 1000 мс.\n• «Проверить VR без запуска» показывает интервал и действие 30 секунд. Затем нажмите «Сохранить».\n• В Cherry Inside отключите «Реагировать на кнопку VR». Работа на приборке требует проверки на ГУ."
+  "sizeBytes": 15829482,
+  "sha256": "d1c2be979b3fa74d0364d8fdb7a34467dbae67c1e98a895403387bd508ca04ee",
+  "url": "https://github.com/azharkov78/cherry-updates/releases/download/voice-lite-v0.1.10-beta/CherryVoiceLite-0.1.10-beta.apk",
+  "notes": "Cherry Voice Lite 0.1.10 · тестовая версия\n\n• По умолчанию работает Vosk 48. Для него ничего скачивать заново не нужно.\n• На устройствах ARM64 можно попробовать TinyASR для русской речи без интернета. В настройках распознавания скачайте и установите отдельный APK, затем нажмите «Включить TinyASR».\n• Проверьте фразы через «Тест микрофона» без выполнения команд. На коротких фразах возможны ошибки. Для возврата нажмите «Вернуться к Vosk 48»."
 }
